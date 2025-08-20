@@ -98,7 +98,7 @@ class Asesino extends Criminal {
 const ladron = new Ladron("Pepito", 4)
 console.log(ladron.robar())
 
-const asesino = new Asesino("Luis", 5)
+const asesino = new Asesino("Luis Miguel", 5)
 console.log(asesino.asesinar())
 
 //Polimorfismo
