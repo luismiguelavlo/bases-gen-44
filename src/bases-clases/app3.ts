@@ -1,5 +1,5 @@
 
-
+/*
 //* Paso 1: Crear criminales y detectives
 //? Queremos una ciudad llena de personajes criminales y detectives
 
@@ -132,4 +132,4 @@ casoAsesinato.agregarEvidencia(new Huella("Huella en la la cama"))
 casoAsesinato.agregarEvidencia(new VideoVigilancia("Video muestra al sospechoso saliendo del hotel"))
 
 casoRobo.resolver(d1)
-casoAsesinato.resolver(d2)
+casoAsesinato.resolver(d2)*/

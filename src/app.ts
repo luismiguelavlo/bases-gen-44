@@ -1,12 +1,14 @@
-import { Battle } from "./battle";
-import { Character } from "./character";
-import { Logger } from "./logger";
+import express from 'express';
+
+import { router as productRouter } from './products/routes'
+
+const app = express()
+const port = 3000
+
+app.use('/products', productRouter)
+//app.use('/categories', ...)
 
 
-const logger = new Logger()
-const battle = new Battle(logger)
-
-const hero = new Character(1, "shinta", 100, 20)
-const orco = new Character(2, "Orco", 150, 13)
-
-battle.battle(hero, orco)
+app.listen(port, () => {
+  console.log(`Example app listening on port ${port}`)
+})
