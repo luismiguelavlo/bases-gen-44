@@ -1,15 +1,13 @@
-import { Request, Response, Router } from "express"
+import { Router } from "express"
+import { createProduct, deleteProduct, getProductById, getProducts, updateProduct } from "./controller"
 
 export const router = Router()
 
-router.get("/list", getProducts)
-router.get('/detail', detailProduct)
+router.get('/', getProducts)
+router.post('/', createProduct)
+
+router.get('/:id', getProductById)
+router.patch('/:id', updateProduct)
+router.delete('/:id', deleteProduct)
 
 
-function getProducts (req: Request, res: Response) {
- res.send('list of products')
-}
-
-function detailProduct (req: Request, res: Response) {
-  res.send('detail of products')
-}
